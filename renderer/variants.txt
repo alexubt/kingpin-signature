@@ -1,0 +1,10 @@
+v01 tod=day&wx=clear&color=80858A&trailer=flatbed&load=tarp
+v02 tod=sunset&wx=clear&color=2B2E33&trailer=flatbed&load=lumber
+v03 tod=night&wx=clear&color=C82127&trailer=conestoga
+v04 tod=day&wx=rain&color=E6E9EC&trailer=flatbed&load=tarp
+v05 tod=day&wx=snow&color=80858A&trailer=stepdeck&load=coils
+v06 tod=sunset&wx=clear&color=E6E9EC&trailer=stepdeck&load=machinery
+v07 tod=night&wx=rain&color=2B2E33&trailer=flatbed&load=coils
+v08 tod=day&wx=clear&color=C82127&trailer=flatbed&load=lumber
+v09 tod=day&wx=snow&color=2B2E33&trailer=conestoga
+v10 tod=sunset&wx=clear&color=80858A&trailer=stepdeck&load=coils

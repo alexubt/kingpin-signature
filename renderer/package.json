@@ -1,0 +1,7 @@
+{
+  "name": "kingpin-signature-renderer",
+  "private": true,
+  "description": "Cartoon 3D truck scene renderer for the Kingpin email signature GIFs",
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "gifsicle": "^7.0.1" }
+}

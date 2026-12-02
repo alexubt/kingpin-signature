@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Verdana;src:local('DejaVu Sans')}
+  @font-face{font-family:Verdana;font-weight:700;src:local('DejaVu Sans Bold')}
+  body{margin:0;background:#000}
+  #card{position:relative;width:600px;height:230px;overflow:hidden}
+  #c{position:absolute;inset:0;width:600px;height:230px;display:block}
+  #shade{position:absolute;inset:0}
+  #ov{position:absolute;inset:0;font-family:Verdana,Geneva,sans-serif}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="card"><canvas id="c"></canvas><div id="shade"></div><div id="ov"></div></div>
+<script type="module" src="./main.js"></script>
+</body></html>
