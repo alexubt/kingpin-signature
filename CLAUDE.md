@@ -23,9 +23,13 @@ plus the 3D renderer that produces the GIFs.
 Signature layout (fixed 600px table, `width="600"`):
 - Left, 266px of real text that inherits the inbox's text color, so it flips between black and white in light and dark mode:
   "Alex Popovici" (20px bold, **normal case, not all caps**), "Fleet Manager" in red, a short red rule,
-  phone 224 624 3323 (bold), fax (gray), fleet@kingpintrucking.com (red), then a red G mark
-  beside "Kingpin Trucking Inc." / "Des Plaines, IL" / "USDOT 3317746   MC 1055069", then a one-line
-  confidentiality notice.
+  PHONE (224) 624-3323 and FAX (224) 777-7007 (small gray uppercase labels in one column, numbers bold
+  11px, styled identically; US numbers as (xxx) xxx-xxxx), fleet@kingpintrucking.com (red), then the
+  44x46 red G mark beside "Kingpin Trucking Inc." (bold) and three quiet gray lines USDOT 3317746 /
+  MC 1055069 / SCAC KTIR (no city, no red, no bold: Alex found red/bold IDs too busy), then a one-line
+  confidentiality notice. Red is kept to the title, the rule, the email, the G and the scene edge.
+  The same layout is the "Kingpin Trucking" template in the LoadBoardMailer extension
+  (alexubt/loadboard, src/lib/signature/signatureTemplates.ts); change both together.
 - Right: the 334x230 scene GIF, cut along a **slanted left edge outlined in Kingpin red**; left of the edge is transparent.
 - **Same layout on phone and desktop.** Phone mail apps shrink the fixed 600px table to fit. Alex rejected a
   responsive version that stacked the scene under the text.
