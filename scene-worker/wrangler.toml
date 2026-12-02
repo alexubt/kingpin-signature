@@ -1,0 +1,10 @@
+name = "kingpin-scene"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+[vars]
+REPO = "alexubt/kingpin-signature"
+# Git ref jsDelivr serves the GIFs from. A tag (e.g. "scenes-v1") is best: jsDelivr caches it permanently and a new
+# tag switches every signature to the new set at once. "main" also works but jsDelivr can serve a branch up to 12 h stale.
+REF = "scenes-v1"
+SCENE_COUNT = "40"

@@ -3,3 +3,4 @@ frames/
 __pycache__/
 *.tmp.png
 raw_cut.gif
+models/

@@ -50,7 +50,9 @@ Scene / art direction:
 
 ## The renderer (`renderer/`)
 
-Three.js 0.170 scene rendered in headless Chrome (SwiftShader WebGL) by Playwright, one frame per screenshot.
+Three.js 0.170 scene rendered in headless Chrome by Playwright, one frame per screenshot. `render.py --gpu` runs WebGL on the
+RTX 3080 Ti (ANGLE/D3D11), about 4-5x faster per frame than the default SwiftShader (CPU) and visually identical
+(about 0.15% of pixels differ, on anti-aliased edges). `render_scenes.py` uses the GPU by default (`--cpu` to opt out).
 
 ```
 cd renderer
@@ -64,7 +66,7 @@ python make_scene_gif.py frames/day kingpin-scene-day.gif
 Scene URL parameters (`main.js`):
 | param | values |
 |---|---|
-| `model` | `389` (long-nose, approved) / `579` (aero, **work in progress**) |
+| `model` | `389pb` (**default**: Peterbilt 389 from the game-mod export, `&cab=b` or `c`, parts on truck.pmg locators; model files gitignored) / `389` (W900 kit truck) / `579` (aero, **work in progress**) |
 | `tod` | `day`, `sunset`, `night` |
 | `wx` | `clear`, `rain`, `snow` (rain and snow are animated screen-space overlays) |
 | `color` | hex without `#` |
@@ -76,7 +78,7 @@ Scene URL parameters (`main.js`):
 
 `make_scene_gif.py` expects frames rendered at `--scale 2`. It crops from x=266 css px, masks along the
 edge (x = 300 - 32*y/230), builds one shared 255-color palette, and encodes with gifsicle `-O3 --lossy=20`.
-Output is 668x460 px, displayed at 334x230.
+It also trims the top 42 css px (`--top`, default 42): output is 668x376 px, displayed at **334x188 (about 16:9)**, chosen by Alex on 2026-12-02 (trim the top only). The broadside and grille shots of `move=cuts` shift their picture down (`setViewOffset`) so the logo and the G plate stay in frame. The live `kingpin-scene-day/night.gif` are still 334x230 until the signature switches to the random link.
 
 `variants.txt` holds the 10 combinations Alex reviewed (`previews/variations-sheet.png`).
 
@@ -96,10 +98,12 @@ Output is 668x460 px, displayed at 334x230.
 2. **Render 36 scenes**, each a random but balanced mix of model (about half 389, half 579), color, time of day,
    weather, trailer and load. Each option should appear roughly equally; flatbed should dominate. Alex agreed on 36;
    don't go overboard. Show a contact sheet of stills first.
-3. **Random image link (Vercel).** Add `api/scene.js` (plus a `vercel.json` rewrite to `/scene.gif`) that
-   returns a random GIF from `scenes/` with `Cache-Control: no-store, max-age=0`, so each open or refresh can
-   show a different scene. Alex connects the repo to Vercel himself; then point the signature's scene `src` at the
-   Vercel URL. Keep `kingpin-scene-day.gif` as the static fallback.
+3. **Random image link (Cloudflare Worker + jsDelivr, chosen 2026-12-02).** `scene-worker/` holds a Worker that answers
+   `/scene.gif` with a `no-store` 302 to a random `scenes/NN.gif` (01..40) served by jsDelivr from this public repo
+   (`cdn.jsdelivr.net/gh/alexubt/kingpin-signature@<REF>/scenes/NN.gif`). Vercel was dropped (its free plan is non-commercial
+   only; a function also can't return files over 4.5 MB). Alex deploys it with his Cloudflare account (`npx wrangler deploy`),
+   then point the signature's scene `src` at the Worker URL. Keep `kingpin-scene-day.gif` as the static fallback.
+   Gmail and Apple Mail proxy images, so they fix one scene per email; Outlook re-fetches on each open.
 
 ## Ideas Alex declined or that were ruled out
 

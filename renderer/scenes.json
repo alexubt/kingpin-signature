@@ -1,0 +1,374 @@
+[
+ {
+  "model": "389",
+  "color": "black",
+  "tod": "day",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "cab": "b",
+  "load": "coils",
+  "id": "01"
+ },
+ {
+  "model": "389",
+  "color": "nardo",
+  "tod": "day",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "coils",
+  "id": "02"
+ },
+ {
+  "model": "389",
+  "color": "red",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "tarp",
+  "id": "03"
+ },
+ {
+  "model": "389",
+  "color": "white",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "tarp",
+  "id": "04"
+ },
+ {
+  "model": "389",
+  "color": "white",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "b",
+  "load": "tarp",
+  "id": "05"
+ },
+ {
+  "model": "389",
+  "color": "nardo",
+  "tod": "day",
+  "wx": "snow",
+  "trailer": "conestoga",
+  "cab": "c",
+  "id": "06"
+ },
+ {
+  "model": "389",
+  "color": "black",
+  "tod": "day",
+  "wx": "snow",
+  "trailer": "conestoga",
+  "cab": "b",
+  "id": "07"
+ },
+ {
+  "model": "389",
+  "color": "white",
+  "tod": "night",
+  "wx": "clear",
+  "trailer": "stepdeck",
+  "cab": "b",
+  "load": "machinery",
+  "id": "08"
+ },
+ {
+  "model": "389",
+  "color": "black",
+  "tod": "night",
+  "wx": "clear",
+  "trailer": "stepdeck",
+  "cab": "c",
+  "load": "machinery",
+  "id": "09"
+ },
+ {
+  "model": "389",
+  "color": "red",
+  "tod": "night",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "coils",
+  "id": "10"
+ },
+ {
+  "model": "389",
+  "color": "nardo",
+  "tod": "night",
+  "wx": "clear",
+  "trailer": "stepdeck",
+  "cab": "b",
+  "load": "machinery",
+  "id": "11"
+ },
+ {
+  "model": "389",
+  "color": "black",
+  "tod": "night",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "b",
+  "load": "tarp",
+  "id": "12"
+ },
+ {
+  "model": "389",
+  "color": "red",
+  "tod": "night",
+  "wx": "snow",
+  "trailer": "conestoga",
+  "cab": "c",
+  "id": "13"
+ },
+ {
+  "model": "389",
+  "color": "red",
+  "tod": "sunset",
+  "wx": "clear",
+  "trailer": "conestoga",
+  "cab": "b",
+  "id": "14"
+ },
+ {
+  "model": "389",
+  "color": "black",
+  "tod": "sunset",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "tarp",
+  "id": "15"
+ },
+ {
+  "model": "389",
+  "color": "white",
+  "tod": "sunset",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "b",
+  "load": "tarp",
+  "id": "16"
+ },
+ {
+  "model": "389",
+  "color": "nardo",
+  "tod": "sunset",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "cab": "b",
+  "load": "tarp",
+  "id": "17"
+ },
+ {
+  "model": "389",
+  "color": "nardo",
+  "tod": "sunset",
+  "wx": "snow",
+  "trailer": "flatbed",
+  "cab": "c",
+  "load": "coils",
+  "id": "18"
+ },
+ {
+  "model": "389",
+  "color": "red",
+  "tod": "sunset",
+  "wx": "snow",
+  "trailer": "stepdeck",
+  "cab": "b",
+  "load": "machinery",
+  "id": "19"
+ },
+ {
+  "model": "389",
+  "color": "white",
+  "tod": "sunset",
+  "wx": "snow",
+  "trailer": "stepdeck",
+  "cab": "c",
+  "load": "machinery",
+  "id": "20"
+ },
+ {
+  "model": "579",
+  "color": "black",
+  "tod": "day",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "21"
+ },
+ {
+  "model": "579",
+  "color": "nardo",
+  "tod": "day",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "22"
+ },
+ {
+  "model": "579",
+  "color": "white",
+  "tod": "day",
+  "wx": "clear",
+  "trailer": "conestoga",
+  "id": "23"
+ },
+ {
+  "model": "579",
+  "color": "black",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "conestoga",
+  "id": "24"
+ },
+ {
+  "model": "579",
+  "color": "nardo",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "load": "tarp",
+  "id": "25"
+ },
+ {
+  "model": "579",
+  "color": "red",
+  "tod": "day",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "load": "tarp",
+  "id": "26"
+ },
+ {
+  "model": "579",
+  "color": "black",
+  "tod": "day",
+  "wx": "snow",
+  "trailer": "stepdeck",
+  "load": "machinery",
+  "id": "27"
+ },
+ {
+  "model": "579",
+  "color": "nardo",
+  "tod": "night",
+  "wx": "clear",
+  "trailer": "stepdeck",
+  "load": "machinery",
+  "id": "28"
+ },
+ {
+  "model": "579",
+  "color": "red",
+  "tod": "night",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "load": "tarp",
+  "id": "29"
+ },
+ {
+  "model": "579",
+  "color": "white",
+  "tod": "night",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "load": "tarp",
+  "id": "30"
+ },
+ {
+  "model": "579",
+  "color": "red",
+  "tod": "night",
+  "wx": "snow",
+  "trailer": "stepdeck",
+  "load": "machinery",
+  "id": "31"
+ },
+ {
+  "model": "579",
+  "color": "black",
+  "tod": "night",
+  "wx": "snow",
+  "trailer": "stepdeck",
+  "load": "machinery",
+  "id": "32"
+ },
+ {
+  "model": "579",
+  "color": "white",
+  "tod": "night",
+  "wx": "snow",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "33"
+ },
+ {
+  "model": "579",
+  "color": "nardo",
+  "tod": "sunset",
+  "wx": "clear",
+  "trailer": "conestoga",
+  "id": "34"
+ },
+ {
+  "model": "579",
+  "color": "red",
+  "tod": "sunset",
+  "wx": "clear",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "35"
+ },
+ {
+  "model": "579",
+  "color": "white",
+  "tod": "sunset",
+  "wx": "clear",
+  "trailer": "stepdeck",
+  "load": "machinery",
+  "id": "36"
+ },
+ {
+  "model": "579",
+  "color": "white",
+  "tod": "sunset",
+  "wx": "rain",
+  "trailer": "flatbed",
+  "load": "tarp",
+  "id": "37"
+ },
+ {
+  "model": "579",
+  "color": "red",
+  "tod": "sunset",
+  "wx": "rain",
+  "trailer": "conestoga",
+  "id": "38"
+ },
+ {
+  "model": "579",
+  "color": "nardo",
+  "tod": "sunset",
+  "wx": "snow",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "39"
+ },
+ {
+  "model": "579",
+  "color": "black",
+  "tod": "sunset",
+  "wx": "snow",
+  "trailer": "flatbed",
+  "load": "coils",
+  "id": "40"
+ }
+]
