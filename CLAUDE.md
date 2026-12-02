@@ -6,8 +6,10 @@ plus the 3D renderer that produces the GIFs.
 
 ## What is live right now (don't break it)
 
-- `kingpin-signature-day.html` is the installed signature (`kingpin-signature-night.html` is the same with the night GIF).
-- The signature loads its images straight from this repo:
+- `kingpin-signature-day.html` / `-night.html` now load the scene from the random-scene Worker
+  `https://kingpin-scene.gata.workers.dev/scene.gif` (334x188; deployed 2026-12-02, serves tag `scenes-v1`).
+  Signatures installed before that still load the old static GIF, so keep it:
+- Older installed signatures load their images straight from this repo:
   - `https://raw.githubusercontent.com/alexubt/kingpin-signature/main/kingpin-scene-day.gif`
   - `https://raw.githubusercontent.com/alexubt/kingpin-signature/main/kingpin-scene-night.gif`
   - `https://raw.githubusercontent.com/alexubt/kingpin-signature/main/kingpin-gmark-email.png`
@@ -101,8 +103,8 @@ It also trims the top 42 css px (`--top`, default 42): output is 668x376 px, dis
 3. **Random image link (Cloudflare Worker + jsDelivr, chosen 2026-12-02).** `scene-worker/` holds a Worker that answers
    `/scene.gif` with a `no-store` 302 to a random `scenes/NN.gif` (01..40) served by jsDelivr from this public repo
    (`cdn.jsdelivr.net/gh/alexubt/kingpin-signature@<REF>/scenes/NN.gif`). Vercel was dropped (its free plan is non-commercial
-   only; a function also can't return files over 4.5 MB). Alex deploys it with his Cloudflare account (`npx wrangler deploy`),
-   then point the signature's scene `src` at the Worker URL. Keep `kingpin-scene-day.gif` as the static fallback.
+   only; a function also can't return files over 4.5 MB). **Done 2026-12-02:** deployed as
+   `https://kingpin-scene.gata.workers.dev/scene.gif` and both signature HTML files point at it. Keep `kingpin-scene-day.gif` as the static fallback.
    Gmail and Apple Mail proxy images, so they fix one scene per email; Outlook re-fetches on each open.
 
 ## Ideas Alex declined or that were ruled out
